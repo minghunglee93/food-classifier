@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+
+# Dataset (don't include in Docker image)
+food-101/
+*.tar.gz
+*.zip
+
+# Model training outputs (we'll only copy the final model)
+*.pth
+!models/best_model.pth
+
+# Testing
+test_*.jpg
+test_*.png
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+*.md
+!requirements.txt
+
+# Other
+.env
+docker-compose.override.yml
